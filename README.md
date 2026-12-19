@@ -87,6 +87,7 @@ claude
 | `docs/02-vibe.md` | 字幕づくりの手順の Vibe の段階で何を入れて何が出てくるか、翻訳はどこでするか、Vibe 以外の方法との比較 |
 | `docs/03-subtitle-edit.md` | 字幕づくりの手順の Subtitle Edit の段階で何をするかと、文字起こし・翻訳・TTML での保存まで1つでできること |
 | `docs/04-gotranscript.md` | 字幕づくりの手順の GoTranscript の段階で何を入れて何が出てくるかと、GoTranscript という会社、その代わりになる方法 |
+| `docs/05-subtitle-edit-only.md` | Vibe・GoTranscript を使わず、Subtitle Edit だけで字幕を作れるのではないかという仮説と、その根拠・確かめ方 |
 
 <!-- toc:end -->
 
