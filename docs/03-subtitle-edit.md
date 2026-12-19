@@ -2,11 +2,13 @@
 title: Subtitle Edit(字幕の編集アプリ)
 nav_order: 3
 summary: 字幕づくりの手順の Subtitle Edit の段階で何をするかと、文字起こし・翻訳・TTML での保存まで1つでできること
-keywords: [Subtitle Edit, 字幕編集, SRT, TTML, Timed Text, Timed Text 1.0, 翻訳, Auto-translate, 自動翻訳, Google Translate, DeepL, 文字起こし, Speech to text, Whisper, Crisp ASR, 翻訳モード, Open original, Save as, GoTranscript]
+keywords: [Subtitle Edit, セットアップ, インストール, Mac, Windows, 字幕編集, SRT, TTML, Timed Text, Timed Text 1.0, 翻訳, Auto-translate, 自動翻訳, Google Translate, DeepL, 文字起こし, Speech to text, Whisper, Crisp ASR, 翻訳モード, Open original, Save as, GoTranscript]
 checked: 2026-12-19
 verified: 未確認
 thirdparty: [Subtitle Edit, Vibe, GoTranscript, Google Translate, DeepL]
 source:
+  - https://github.com/SubtitleEdit/subtitleedit/releases/latest
+  - https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/faq.md
   - https://wordpress.tv/using-amara-org-to-caption-or-subtitle-a-wordpress-tv-video/
   - https://github.com/SubtitleEdit/subtitleedit
   - https://subtitleedit.github.io/subtitleedit/
@@ -48,6 +50,47 @@ source:
 - **自動翻訳**(Auto-translate):Google Translate・DeepL・AI などで字幕を訳す
 - よくあるまちがいの自動修正、スペルチェック
 - 字幕を動画に焼きこむ、まとめて形式を変換する、など
+
+## セットアップ(Mac・Windows)
+
+2026-12-19 時点の最新版(v5.4.0)をもとにした手順です。AI(Claude)が配布ファイルとドキュメントを読んでまとめたもので、まだ誰も試していません。
+
+### ダウンロード
+
+[GitHub のリリースのページ](https://github.com/SubtitleEdit/subtitleedit/releases/latest)の「Assets」から、自分の PC に合うファイルを選びます。
+
+| PC | ファイル |
+|---|---|
+| Mac(Apple シリコン。M1・M2 など) | `SubtitleEdit-macOS-ARM64.dmg` |
+| Mac(Intel) | `SubtitleEdit-macOS-x64.dmg` |
+| Windows(ふつうの PC) | `SubtitleEdit-Windows-x64-Setup.exe`(インストーラー) |
+| Windows(インストールせずに使いたい) | `SubtitleEdit-Windows-x64.zip`(展開して使う) |
+
+- `SeConv-...` で始まるファイルは、コマンドで形式を変換する別の道具。ふつうはいらない
+- 動く PC:macOS 13 以降(Intel は 12 以降。14 以降がおすすめ)、Windows 10 の 22H2 以降
+
+### Mac
+
+1. ダウンロードした `.dmg` を開く
+2. 出てきた画面で、**「Subtitle Edit.app」を「Applications」(アプリケーション)フォルダにドラッグ**する
+3. 「アプリケーション」フォルダ(または Launchpad)から Subtitle Edit を開く
+
+- v5.2.0 から、Apple の確認(公証)を受けたファイルになったので、そのまま開ける(README より)
+- 動画の再生や音声の処理に使う道具(libmpv・FFmpeg)は、アプリの中に入っている。**別に入れるものはない**
+
+### Windows
+
+1. ダウンロードした `SubtitleEdit-Windows-x64-Setup.exe` を開く
+2. 画面の案内に従ってインストールする
+3. スタートメニューから Subtitle Edit を開く
+
+- Windows では、動画の再生や音声の処理に使う道具(libmpv・FFmpeg)は入っていない。**はじめて動画を開いたときなどに、ダウンロードするか聞かれる**ので、ダウンロードする。「Options → Settings」からもダウンロードできる
+
+### はじめて使うとき
+
+- **画面を日本語にする**:日本語の画面の言葉のファイルがある(Japanese)。設定から画面の言語を選べるはず(どこで選ぶかは未確認)
+- **文字起こし**(Video → Speech to text...):はじめて使うときに、文字起こしのしくみ(エンジン)とモデルが自動でダウンロードされる。大きなファイルなので、時間がかかることがある
+- **自動翻訳**(Translate → Auto-translate...):Google Translate V1 なら、登録も API キーもいらない
 
 ## 字幕づくりの中での Subtitle Edit の役目
 

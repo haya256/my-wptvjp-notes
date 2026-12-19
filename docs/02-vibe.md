@@ -2,11 +2,13 @@
 title: Vibe(文字起こしアプリ)と、その代わりになる方法
 nav_order: 2
 summary: 字幕づくりの手順の Vibe の段階で何を入れて何が出てくるか、翻訳はどこでするか、Vibe 以外の方法との比較
-keywords: [Vibe, 文字起こし, 書き起こし, transcription, 音声認識, Whisper, whisper.cpp, SRT, MP4, 字幕, Subtitle Edit, YouTube 自動字幕, 代替, 比較, 翻訳, 英語字幕, "--task translate", turbo]
+keywords: [Vibe, セットアップ, インストール, Mac, Windows, 文字起こし, 書き起こし, transcription, 音声認識, Whisper, whisper.cpp, SRT, MP4, 字幕, Subtitle Edit, YouTube 自動字幕, 代替, 比較, 翻訳, 英語字幕, "--task translate", turbo]
 checked: 2026-12-19
 verified: 未確認
 thirdparty: [Vibe, Whisper, whisper.cpp, Subtitle Edit, YouTube]
 source:
+  - https://github.com/thewh1teagle/vibe/releases/latest
+  - https://github.com/thewh1teagle/vibe/blob/main/docs/DEBUG.md
   - https://wordpress.tv/using-amara-org-to-caption-or-subtitle-a-wordpress-tv-video/
   - https://github.com/thewh1teagle/vibe
   - https://thewh1teagle.github.io/vibe/
@@ -51,6 +53,45 @@ README に書かれている主な機能です(2026-12-19 時点)。
 - GPU を使って速く処理できる。コマンドラインからも使える
 
 WordPress.tv の手順ページの道具の一覧で、「Vibe (transcription)」のリンク先は Vibe の公式サイト(`https://thewh1teagle.github.io/vibe/`)になっている。手順ページが言う Vibe は、この Vibe で合っている。
+
+## セットアップ(Mac・Windows)
+
+2026-12-19 時点の最新版(v3.4.0)をもとにした手順です。AI(Claude)が配布ファイルとドキュメントを読んでまとめたもので、まだ誰も試していません。
+
+### ダウンロード
+
+[公式サイト](https://thewh1teagle.github.io/vibe/)の「Download」から、または [GitHub のリリースのページ](https://github.com/thewh1teagle/vibe/releases/latest)から、自分の PC に合うファイルを選びます。
+
+| PC | ファイル |
+|---|---|
+| Mac(Apple シリコン。M1・M2 など) | `vibe_3.4.0_aarch64.dmg` |
+| Mac(Intel) | `vibe_3.4.0_x64.dmg` |
+| Windows | `vibe_3.4.0_x64-setup.exe` |
+
+Mac がどちらかは、アップルメニュー →「この Mac について」の「チップ」(Apple M1 など)か「プロセッサ」(Intel)で確かめられます。
+
+### Mac
+
+1. ダウンロードした `.dmg` を開く
+2. 出てきた画面で、**Vibe のアイコンを「アプリケーション」フォルダにドラッグ**する
+3. 「アプリケーション」フォルダから Vibe を開く
+
+### Windows
+
+1. ダウンロードした `vibe_3.4.0_x64-setup.exe` を開く
+2. 画面の案内に従ってインストールする
+3. スタートメニューから Vibe を開く
+
+### はじめて開いたとき
+
+- **文字起こしのモデルを、自動でダウンロード**する(「Downloading OpenAI Model... This happens only once!」と出る)。1回だけで、次からはいらない
+- モデルは大きなファイルなので、時間がかかることがある。どれくらいかかるかは表示されないので、止まって見えても少し待つ
+- ダウンロードが終われば、動画や音声のファイルを読みこんで文字起こしできる
+
+### うまく開けないとき
+
+- 「開発元を確認できない」などの警告が出て開けないときは、Mac は「システム設定 →プライバシーとセキュリティ」、Windows は警告の画面の「詳細情報」から開けることがある(一般的な方法で、Vibe で出るかは未確認。Vibe のリポジトリには Mac・Windows のコード署名の手順書があり、署名して配っているようだ)
+- それでも動かないときは、Vibe のリポジトリの [DEBUG.md](https://github.com/thewh1teagle/vibe/blob/main/docs/DEBUG.md)(英語)に、原因を調べる方法がある
 
 ## 字幕づくりの中での Vibe の役目
 
