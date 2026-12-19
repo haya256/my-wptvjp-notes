@@ -39,6 +39,8 @@ WordPress.tv のハンドブックには、次のように書かれています�
 
 WordPress.tv の手順ページ「[How to add captions or subtitles to a WordPress.tv video](https://wordpress.tv/using-amara-org-to-caption-or-subtitle-a-wordpress-tv-video/)」に載っている手順です。
 
+使う道具は3つです。Vibe と Subtitle Edit は PC にインストールするアプリ、GoTranscript はブラウザで開くウェブサイト(インストールはいらない)です。
+
 1. **動画ファイルの URL を控える**
    動画ページのサイドバーの「Download」欄にある「Med」か「Low」のリンクを右クリックして、リンクをコピーする
 2. **書き起こして SRT ファイルにする(Vibe)**
@@ -47,7 +49,7 @@ WordPress.tv の手順ページ「[How to add captions or subtitles to a WordPre
    Subtitle Edit で SRT を開く。翻訳するときは「Auto translate → Auto translate…」を使う(手順ページでは、エンジンに「Google Translate V1 (free, no API key needed)」を選ぶ例)。
    自動の書き起こしや機械翻訳はまちがいがあるので、**元の言語・翻訳の両方を必ず見直す**。保存するときは、ファイル名に言語を入れる(例:`video_ja.srt`、`video_en.srt`)。Subtitle Edit のくわしいことは [03-subtitle-edit.md](03-subtitle-edit.md)
 4. **SRT を TTML に変換する(GoTranscript)**
-   [GoTranscript の変換ページ](https://gotranscript.com/subtitle-converter)で、出力形式に TTML を選んで変換する
+   [GoTranscript の変換ページ](https://gotranscript.com/subtitle-converter)で、出力形式に TTML を選んで変換する。なお、この段階は、手順 3 の Subtitle Edit で「Timed Text 1.0」として保存すれば、おそらくいらない(未確認)。くわしくは [04-gotranscript.md](04-gotranscript.md)
 5. **WordPress.tv に投稿する**
    動画ページのサイドバーの下にある「Subtitle this video」をクリックする。次のページで、ファイルを選び、言語をドロップダウンから選んで「Submit」を押す
 6. **確認を待つ**

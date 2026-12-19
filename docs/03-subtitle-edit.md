@@ -2,7 +2,7 @@
 title: Subtitle Edit(字幕の編集アプリ)
 nav_order: 3
 summary: 字幕づくりの手順の Subtitle Edit の段階で何をするかと、文字起こし・翻訳・TTML での保存まで1つでできること
-keywords: [Subtitle Edit, 字幕編集, SRT, TTML, Timed Text, 翻訳, Auto-translate, 自動翻訳, Google Translate, DeepL, 文字起こし, Speech to text, Whisper, Crisp ASR, 翻訳モード, Open original, Save as, GoTranscript]
+keywords: [Subtitle Edit, 字幕編集, SRT, TTML, Timed Text, Timed Text 1.0, 翻訳, Auto-translate, 自動翻訳, Google Translate, DeepL, 文字起こし, Speech to text, Whisper, Crisp ASR, 翻訳モード, Open original, Save as, GoTranscript]
 checked: 2026-12-19
 verified: 未確認
 thirdparty: [Subtitle Edit, Vibe, GoTranscript, Google Translate, DeepL]
@@ -25,7 +25,7 @@ source:
 
 - **Subtitle Edit** は、字幕ファイルを作る・直す・翻訳する・形式を変えるための、無料・オープンソースのデスクトップアプリ。WordPress.tv の公式ツールではない
 - 字幕づくりの手順([01-subtitle-contribute.md](01-subtitle-contribute.md))では、「**Vibe が作った SRT を開いて、見直し・翻訳する**」段階を受け持つ
-- 実は Subtitle Edit だけで、**文字起こし(Vibe の段階)から、TTML での保存(GoTranscript の段階)まで**できそう。ただし、Subtitle Edit で保存した TTML を WordPress.tv が受け付けるかは未確認
+- 実は Subtitle Edit だけで、**文字起こし(Vibe の段階)から、TTML での保存(GoTranscript の段階)まで**できそう。とくに GoTranscript の段階は、Subtitle Edit で「**Timed Text 1.0**」として保存すれば、**おそらくいらない**(WordPress.tv が受け付けるかは未確認)
 
 ## Subtitle Edit とは
 
@@ -82,16 +82,27 @@ Subtitle Edit のドキュメントを読むと、手順ページで別の道具
 |---|---|---|---|
 | 2. 文字起こし | Vibe | 文字起こし(Speech to text) | Video → Speech to text... |
 | 3. 翻訳・見直し | Subtitle Edit | (そのまま) | Translate → Auto-translate... |
-| 4. 形式の変換 | GoTranscript | TTML の形式で保存する | File → Save as... で形式に「Timed Text (TTML)」を選ぶ |
+| 4. 形式の変換 | GoTranscript | TTML の形式で保存する | File → Save as... で形式に「**Timed Text 1.0**」を選ぶ |
 
 こうすると、**道具が Subtitle Edit 1つになり、動画や字幕を外部のサイトに上げなくてすみます**(GoTranscript は、ファイルをウェブサイトに上げて変換するサービス)。
 
-ただし、次のことは確かめていません。
+### TTML で保存するときに選ぶ形式
 
-- Subtitle Edit が保存する TTML を、WordPress.tv がそのまま受け付けるか。TTML にはいくつか種類があり、Subtitle Edit にも「Timed Text (TTML)」のほかに、Timed Text の形式がいくつかある(Netflix 向け、iTunes 向けなど)。どれを選べばよいかは未確認
-- 手順ページがなぜ GoTranscript を使っているのか(Subtitle Edit の TTML で問題があったのか、単に紹介しただけなのか)
+Subtitle Edit には、Timed Text(TTML)の形式がいくつかあります(Netflix 向け、iTunes 向け、古い下書きの版など)。選ぶのは「**Timed Text 1.0**」です。
 
-確かめる方法の案:短い動画で、Subtitle Edit で保存した TTML を投稿してみる。または、Slack の **#wptv** で聞く。
+- GoTranscript の変換ページで TTML を選ぶときの名前は「TimedText 1.0 (.xml/.ttml)」。Subtitle Edit の「Timed Text 1.0」は、**同じ規格の名前**
+- Subtitle Edit のソースコードを見ると、「Timed Text 1.0」で保存したファイルは、今の TTML の正式な書き方(`http://www.w3.org/ns/ttml`)になっている
+- なので、**GoTranscript で変換したのと同じ規格の TTML ができるはず**。GoTranscript の段階は、おそらくいらない
+
+### それでも確かめたいこと
+
+- 同じ規格でも、細かい書き方(文字のスタイルの指定など)はアプリごとにちがうことがある。WordPress.tv がそこまで気にするかは未確認
+- Subtitle Edit の書き出しでは、言語の指定(`xml:lang`)の初期値が「en」(英語)になっているようだ(ソースコードを読んだかぎり)。日本語の字幕でこれが問題になるかは未確認。投稿するときに言語を選ぶので、たぶん問題にはならない
+- 手順ページがなぜ GoTranscript を使っているのかは、書かれていない。手順を書いた人が Subtitle Edit で保存できることを知らなかっただけかもしれないし、何か問題があったのかもしれない
+
+確かめる方法の案:短い動画で、Subtitle Edit の「Timed Text 1.0」で保存した TTML を投稿してみる。字幕がきちんと出れば、GoTranscript はいらないと言える。または、Slack の **#wptv** で「Subtitle Edit の Timed Text 1.0 で保存したファイルでもよいか」と聞く。
+
+GoTranscript のくわしいことは [04-gotranscript.md](04-gotranscript.md)。
 
 ## 文字起こし(Speech to text)
 
@@ -138,4 +149,4 @@ Vibe との違いは [02-vibe.md](02-vibe.md) の「Vibe の代わりになる�
 ## メモ
 
 - この記事は、AI(Claude)が Subtitle Edit の GitHub・ドキュメントと WordPress.tv の手順ページを読んでまとめたもの。haya256 は、Subtitle Edit を自分では試していない
-- いちばん確かめたいのは、**Subtitle Edit で保存した TTML を WordPress.tv が受け付けるか**。受け付けるなら、手順がずっと簡単になる
+- いちばん確かめたいのは、**Subtitle Edit の「Timed Text 1.0」で保存した TTML を WordPress.tv が受け付けるか**。受け付けるなら、手順がずっと簡単になる
