@@ -43,11 +43,7 @@ WordPress.tv や WordPress とは関係のない会社です。WordPress.tv の�
 
 ## 字幕づくりの中での GoTranscript の役目
 
-| 段階 | 使う道具 | 入れるもの(インプット) | 出てくるもの(アウトプット) |
-|---|---|---|---|
-| 3. 翻訳・見直し | Subtitle Edit | SRT | 見直した SRT |
-| **4. 形式の変換** | **GoTranscript** | **3 の SRT** | **TTML ファイル**(`*.ttml`) |
-| 5. 投稿 | WordPress.tv | 4 の TTML と言語の選択 | 確認(モデレーション)待ちの投稿 |
+全体の流れの**段階4(形式の変換)**で使います。全体の流れと、段階ごとのインプット・アウトプットは、[01-subtitle-contribute.md](01-subtitle-contribute.md) の「手順」にまとめてあります。
 
 ### なぜ変換がいるのか
 

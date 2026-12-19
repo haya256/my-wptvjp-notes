@@ -55,6 +55,22 @@ WordPress.tv の手順ページ「[How to add captions or subtitles to a WordPre
 6. **確認を待つ**
    「Success! Your subtitles will go through a short moderation process」と出たら投稿完了。確認が済むと動画に字幕が付く
 
+### 段階ごとのインプット・アウトプット
+
+上の手順を、段階ごとに「何を入れて、何が出てくるか」で整理しました。
+
+| 段階 | 使う道具 | 入れるもの(インプット) | 出てくるもの(アウトプット) |
+|---|---|---|---|
+| 1. 動画の URL を控える | ブラウザ | WordPress.tv の動画ページ | 動画ファイル(MP4)の URL。サイドバーの「Download」欄の「Med」か「Low」のリンク |
+| (1と2の間) 動画を保存する | ブラウザ | 1 の URL | MP4 ファイル。手順ページには、はっきり書かれていない |
+| 2. 書き起こし | Vibe | MP4 ファイル | 動画の言語の SRT ファイル(`*.srt`) |
+| 3. 見直し・翻訳 | Subtitle Edit | 2 の SRT | 見直した SRT(翻訳したときは、元の言語と翻訳の2つ。例:`video_ja.srt`・`video_en.srt`) |
+| 4. 形式の変換 | GoTranscript | 3 の SRT | TTML ファイル(`*.ttml`) |
+| 5. 投稿 | WordPress.tv | 4 の TTML と言語の選択 | 確認(モデレーション)待ちの投稿 |
+| 6. 確認を待つ | (WordPress.tv チーム) | 5 の投稿 | 動画に付いた字幕 |
+
+それぞれの道具のくわしいことは、[02-vibe.md](02-vibe.md)・[03-subtitle-edit.md](03-subtitle-edit.md)・[04-gotranscript.md](04-gotranscript.md) にあります。
+
 ## 投稿したあと(確認する側の手順)
 
 確認する側(WordPress.tv チーム)の手順は「[How to Approve Subtitles on WordPress TV](https://make.wordpress.org/tv/handbook/subtitlescaptions/how-to-approve-subtitles-on-wordpress-tv/)」にあります。投稿する側が知っておくとよい点は次のとおりです。
