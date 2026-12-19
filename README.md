@@ -83,6 +83,7 @@ claude
 
 | ファイル | 内容 |
 |---|---|
+| `docs/01-subtitle-contribute.md` | WordPress.tv の動画に字幕を付けて投稿する手順と、調べてわかったこと・わからなかったこと |
 
 <!-- toc:end -->
 

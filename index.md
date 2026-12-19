@@ -23,6 +23,7 @@ WordPress.tv のほか、WordPress 本体や WordCamp など、関連する話�
 
 | 記事 | 内容 |
 |---|---|
+| [WordPress.tv に字幕でコントリビュートする](docs/01-subtitle-contribute.md) | WordPress.tv の動画に字幕を付けて投稿する手順と、調べてわかったこと・わからなかったこと |
 
 <!-- toc:end -->
 
