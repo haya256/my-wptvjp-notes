@@ -84,6 +84,7 @@ claude
 | ファイル | 内容 |
 |---|---|
 | `docs/01-subtitle-contribute.md` | WordPress.tv の動画に字幕を付けて投稿する手順と、調べてわかったこと・わからなかったこと |
+| `docs/02-vibe.md` | 字幕づくりの手順の Vibe の段階で何を入れて何が出てくるか、翻訳はどこでするか、Vibe 以外の方法との比較 |
 
 <!-- toc:end -->
 
