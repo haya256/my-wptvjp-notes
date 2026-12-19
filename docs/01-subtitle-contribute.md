@@ -45,7 +45,7 @@ WordPress.tv の手順ページ「[How to add captions or subtitles to a WordPre
    Vibe に MP4 を読みこむと、動画の言語で自動的に書き起こしてくれる。結果を SRT ファイル(`*.srt`)で保存する。Vibe とは何か、Vibe の代わりになる方法は [02-vibe.md](02-vibe.md)
 3. **見直す・翻訳する(Subtitle Edit)**
    Subtitle Edit で SRT を開く。翻訳するときは「Auto translate → Auto translate…」を使う(手順ページでは、エンジンに「Google Translate V1 (free, no API key needed)」を選ぶ例)。
-   自動の書き起こしや機械翻訳はまちがいがあるので、**元の言語・翻訳の両方を必ず見直す**。保存するときは、ファイル名に言語を入れる(例:`video_ja.srt`、`video_en.srt`)
+   自動の書き起こしや機械翻訳はまちがいがあるので、**元の言語・翻訳の両方を必ず見直す**。保存するときは、ファイル名に言語を入れる(例:`video_ja.srt`、`video_en.srt`)。Subtitle Edit のくわしいことは [03-subtitle-edit.md](03-subtitle-edit.md)
 4. **SRT を TTML に変換する(GoTranscript)**
    [GoTranscript の変換ページ](https://gotranscript.com/subtitle-converter)で、出力形式に TTML を選んで変換する
 5. **WordPress.tv に投稿する**

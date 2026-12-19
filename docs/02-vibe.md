@@ -97,7 +97,7 @@ SRT ファイルの中身は、次のような、ふつうのテキストです(
 
 ### A. Subtitle Edit の文字起こし機能を使う
 
-段階3で使う [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) には、音声を文字起こしする機能(Speech to text)が入っています。更新履歴には、whisper.cpp・WhisperX・Crisp ASR などの文字起こしのしくみや、日本語向けのモデル(anime-whisper)が出てきます。インターネットの文字起こしサービス(Google Cloud Speech-to-Text、OpenAI など)も選べます。
+段階3で使う [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit)([03-subtitle-edit.md](03-subtitle-edit.md))には、音声を文字起こしする機能(Speech to text)が入っています。更新履歴には、whisper.cpp・WhisperX・Crisp ASR などの文字起こしのしくみや、日本語向けのモデル(anime-whisper)が出てきます。インターネットの文字起こしサービス(Google Cloud Speech-to-Text、OpenAI など)も選べます。
 
 - よい点:**段階2と3を1つのアプリでできる**。道具が1つ減り、文字起こししたものをそのまま見直せる
 - 気になる点:Subtitle Edit は機能が多く、最初は画面がわかりにくい。PC の中で文字起こしをするには、最初に、文字起こしに使うモデル(大きなファイル)のダウンロードがいる
